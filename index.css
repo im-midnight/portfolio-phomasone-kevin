@@ -6,6 +6,7 @@
     --accent:    #ffd803;
     --secondary: #e3f6f5;
     --tertiary:  #bae8e8;
+    --footer:    #449174;
     --shadow : rgba(39, 35, 67, 0.12);
 
     /* gouttières fluides réutilisées partout à la place de 60px en dur */
@@ -778,134 +779,16 @@ nav {
     color: var(--headline);
 }
 
-/* Footer */
-/* [data-theme="dark"] .footer {
-    background-color: var(--headline);
-    background-image: url(assets/background-footer-dark.jpg);
-} */
+/* Footer (base) : le layout est dans « Footer v2 » en bas du fichier */
 .footer {
-    /* même logique de contraste que .nav-right button : fond foncé
-       (--headline) + accent, pour trancher avec le reste du site qui
-       est clair */
-    background: var(--headline);
-    background-image: url(assets/background-footer.webp);
+    background: var(--footer);
     background-size: cover;
-    background-position: center ; /* ex: montre le bas de l'image */
+    background-position: center;
     background-repeat: no-repeat;
-    color: var(--secondary);
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 1.75rem;
-    text-align: center;
-    padding: 3.5rem var(--gutter) 2.5rem;
 }
 
-.footer .row {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-}
-
-/* icônes sociales */
-.footer .row a {
-    text-decoration: none;
-    transition: color 0.2s, transform 0.2s;
-}
-
-.footer .row a:hover{
-    transform: translateY(-5px);
-}
-
-.footer .row ul{
-    width:100%;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    list-style: none;
-    transition: color 0.2s, transform 0.2s;
-}
-
-.footer .row ul li{
-    display:inline-block;
-    margin:0px 30px;
-}
-
-.footer .row ul li a {
-    font-family: 'Tanker-Regular',sans-serif;
-    font-size: 1rem;
-    letter-spacing: 1px;
-    color: #1c1a2e;
-    background-color: #fffffe;
-    border-radius: 100px;
-    padding: 8px 18px;
-}
-
-.footer .row ul :hover {
-    transition: color 0.2s, transform 0.2s;
-    transform: translateY(-5px);
-}
-
-.footer .row a i{
-    font-size:2em;
-    margin:0% 1%;
-}
-.social-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 18px;
-    background: #fffffe;
-    border-radius: 100px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    color: #1c1a2e;
-    transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.15s;
-    white-space: nowrap;
-}
-
-/* ligne de copyright */
-.footer .row:last-child {
-  font-size: 1.5rem;
-  letter-spacing: 1px;
-  color: #fffffe;
-  font-family: 'Tanker-Regular',sans-serif;
-}
-
-@media (max-width:720px){
-    .footer{
-        text-align:left;
-        align-items: flex-start;
-        padding:5%;
-    }
-    .footer .row {
-        justify-content: flex-start;
-    }
-    .footer .row ul{
-        justify-content: flex-start;
-    }
-    .footer .row ul li{
-        display:block;
-        margin:10px 0px;
-        text-align:left;
-    }
-    .footer .row a i{
-        margin:0% 3%;
-    }
-}
-
-@media (max-width: 400px) {
-
-    .footer {
-        gap: 1.25rem;
-    }
-    .footer .row a i {
-        font-size: 1.7em;
-    }
-}
 /* ── RESPONSIVE ── */
 
 /* la grille contact passait en 1 colonne seulement sous 900px alors que
@@ -936,28 +819,25 @@ nav {
 
 
 /* ── Dark mode : dérivé de la palette Happy Hues (pas de nouvelles teintes) ── */
+/* ── Dark mode : « nuit violette », dérivé du --headline clair (#272343) ── */
 [data-theme="dark"] {
-    --bg:        #16161a; /* variante assombrie de --headline (#272343) */
-    --headline:  #fffffe; /* devient le --bg clair d'origine */
-    --paragraph: #94a1b2; /* --paragraph éclairci pour rester lisible sur fond sombre */
-    --accent:    #393ea9; /* inchangé : reste le point chaud, comme la lumière aux fenêtres */
-    --secondary: #1e2a63; /* --secondary assombri, garde la même teinte violette */
-    --tertiary:  #1e2a63; /* --tertiary assombri, sert de bordures/contours */
-    --shadow: rgba(96, 95, 104, 0.12);
+    --bg:        #13111c; /* fond de page : noir violacé */
+    --headline:  #f5f3ff; /* titres + fond des boutons clairs (Contact, tags) */
+    --paragraph: #b4aed1; /* texte courant : lavande adoucie */
+    --accent:    #6354e0; /* violet vif : bouton principal, section formation, barre de progression */
+    --secondary: #353e61; /* cartes, toggles, pastilles de compétences */
+    --tertiary:  #2d2750; /* section projets, bordures */
+    --footer:    #1e3d31; /* footer */
+    --shadow:    rgba(0, 0, 0, 0.35);
 }
 
-/* le footer utilise --headline comme fond en light mode ;
-   en dark mode --headline devient blanc, donc on force un fond sombre ici */
+
+
 [data-theme="dark"] .footer {
-    background-position: bottom ;
-    background-image: url('assets/background-footer-dark.webp');
+    background-position: bottom;
 }
 .image-wrapper .icon-dark {
     display: none;
-}
-
-[data-theme="dark"] .footer {
-    background-color: var(--bg);
 }
 
 [data-theme="dark"] .image-wrapper .icon-light {
@@ -1000,4 +880,145 @@ nav {
 }
 .theme-toggle input:checked ~ .theme-toggle-track .theme-toggle-thumb {
     left: 22px;
+}
+
+/* ── Footer v2 : 2 colonnes + barre du bas ── */
+.footer.footer-v2 {
+    align-items: stretch;
+    text-align: left;
+    gap: 0;
+    padding: 5rem var(--gutter) 0;
+}
+
+.footer-v2 .footer-main,
+.footer-v2 .footer-bottom {
+    width: 100%;
+    max-width: 1136px;
+    margin: 0 auto;
+}
+
+.footer-v2 .footer-main {
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 610px);
+    gap: 4rem;
+    align-items: center;
+    padding-bottom: 4rem;
+}
+
+/* colonne gauche */
+.footer-v2 .footer-logo {
+    display: inline-block;
+    font-family: 'Tanker-Regular', sans-serif;
+    font-size: clamp(5rem, 10vw, 9rem);
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #fffffe;
+    text-decoration: none;
+}
+.footer-v2 .footer-logo span { color: var(--accent); }
+
+.footer-v2 .footer-role {
+    margin: 1.25rem 0 1rem;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.footer-v2 .footer-text {
+    max-width: 360px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* colonne droite */
+.footer-v2 .footer-label {
+    margin-bottom: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-v2 .footer-links {
+    /* reset de la règle globale `nav { ... }` de la navbar */
+    height: auto;
+    margin: 0;
+    padding: 0;
+    backdrop-filter: none;
+    justify-content: flex-start;
+    align-items: stretch;
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.footer-v2 .footer-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 3rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fffffe;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+}
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 0;
+
+}
+.footer-v2 .footer-links a:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.25); }
+.footer-v2 .footer-links a:hover { transform: translateX(8px); }
+
+.footer-v2 .link-name {
+    font-family: 'Tanker-Regular', sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    letter-spacing: 1px;
+    line-height: 1;
+}
+.footer-v2 .link-info {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* barre du bas */
+.footer-v2 .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+.footer-v2 .footer-bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.footer-v2 .footer-bottom a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-v2 .footer-bottom a:hover { color: #fffffe; }
+
+@media (max-width: 900px) {
+    .footer-v2 .footer-main { grid-template-columns: 1fr; gap: 3rem; }
+}
+@media (max-width: 720px) {
+    .footer.footer-v2 { padding: 3.5rem var(--gutter) 0; }
+    .footer-v2 .footer-bottom { flex-direction: column; align-items: flex-start; }
+}
+.footer-v2 .back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
 }

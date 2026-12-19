@@ -116,6 +116,10 @@ var data = {
         "sub-section-title3" : "Un même utilisateur possède un ID durant au maximum 24h (selon les réglages par défaut et donc inchangés de Umami).",
         "policy-section-titleEX" : "Exemple",
         "example" : "Soit un utilisateur se connectant pour la première fois de la journée à 23h30. Il décide de se connecter une seconde fois par la suite à 00h07 : il sera alors considéré comme 2 personnes différentes car son ID a été modifié.",
+        "footer-top" : "Retour en haut" ,
+        "footer-label" : "Retrouvez-moi",
+        "footer-role" : "Étudiant en BUT Informatique",
+        "footer-text" : "Linkedin est le moyen le plus simple de me joindre."
     },
     "en": {
         "project": "Projects",
@@ -234,6 +238,10 @@ var data = {
         "sub-section-title3" : "A single user's ID is valid for a maximum of 24 hours (according to Umami's default settings, which have not been changed).",
         "policy-section-titleEX" : "Example",
         "example" : "Suppose a user logs in for the first time that day at 11:30 PM. They then decide to log in a second time at 12:07 AM: they will be considered two different people because their ID has changed.",
+        "footer-top" : "Back to Top",
+        "footer-label" : "Elsewhere",
+        "footer-role" : "Student in BSc Computer Science",
+        "footer-text" : "Linkedin is the easiest way to reach me."
     },
     "vi": {
         "project": "Dự án",
@@ -351,6 +359,10 @@ var data = {
         "sub-section-title3" : "Một người dùng sẽ có một ID tồn tại tối đa 24 giờ (theo cài đặt mặc định và do đó không thay đổi của Umami).",
         "policy-section-titleEX" : "Ví dụ",
         "example" : "Giả sử một người dùng đăng nhập lần đầu tiên trong ngày vào lúc 23h30. Sau đó, người dùng này quyết định đăng nhập lần thứ hai vào lúc 00h07: lúc này, người dùng sẽ được coi là hai người khác nhau vì ID của họ đã thay đổi.",
+        "footer-top" : "Quay trở lại đầu trang",
+        "footer-label" : "Kết nối với mình",
+        "footer-role" : "Sinh viên ngành Công nghệ Thông tin",
+        "footer-text" : "Linkedin là cách dễ nhất để liên hệ với mình."
     }
 };
 
