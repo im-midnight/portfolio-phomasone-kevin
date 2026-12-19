@@ -7,6 +7,7 @@
     --secondary: #e3f6f5;
     --tertiary:  #bae8e8;
     --footer:    #449174;
+    --toggle:    #ffb300;
     --shadow : rgba(39, 35, 67, 0.12);
 
     /* gouttières fluides réutilisées partout à la place de 60px en dur */
@@ -409,7 +410,7 @@ nav {
 }
 .utility-wrap{
     display: flex;
-    align-items: center;
+    gap: 1rem;
 }
 /* Responsive navabar */
 @media screen and (max-width: 1012px) {
@@ -848,40 +849,89 @@ nav {
 }
 
 /* ── Toggle thème (même logique visuelle que .langWrap) ── */
-.theme-toggle {
-    display: inline-flex;
-    align-items: center;
-    cursor: pointer;
-    margin-left: 8px;
+/* ===== Theme switch ===== */
+/* ===== Theme toggle ===== */
+.mode-toggle {
+  --mt-dur: 0.4s;
+  --mt-ease: cubic-bezier(0.65, 0, 0.35, 1);
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  color: var(--toggle);   /* follows your text color in light/dark */
+  -webkit-tap-highlight-color: transparent;
 }
-.theme-toggle input {
-    position: absolute;
-    opacity: 0;
-    pointer-events: none;
+.mode-toggle__input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
 }
-.theme-toggle-track {
-    position: relative;
-    width: 44px;
-    height: 24px;
-    border-radius: 100px;
-    background-color: var(--secondary);
-    transition: background-color 0.3s ease;
+.mode-toggle__icon {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: currentColor;
+  stroke: none;
+  pointer-events: none;
+  transition: transform calc(var(--mt-dur) * 1.5) var(--mt-ease);
 }
-.theme-toggle-thumb {
-    position: absolute;
-    top: 2px;
-    left: 2px;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: var(--bg);
-    box-shadow: 0 2px 6px rgba(39, 35, 67, 0.25);
-    transition: left 0.3s ease;
+.mode-toggle__core,
+.mode-toggle__cut,
+.mode-toggle__rays {
+  transition:
+    transform var(--mt-dur) var(--mt-ease),
+    opacity var(--mt-dur) var(--mt-ease);
 }
-.theme-toggle input:checked ~ .theme-toggle-track .theme-toggle-thumb {
-    left: 22px;
+.mode-toggle__core {
+  transform-origin: 12px 12px;
+}
+.mode-toggle__cut {
+  transform: translate(12px, -13px);      /* hidden off the top-right */
+}
+.mode-toggle__rays {
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  transform-origin: 12px 12px;
 }
 
+/* checked = dark (moon) */
+.mode-toggle__input:checked + .mode-toggle__icon {
+  transform: rotate(40deg);
+}
+.mode-toggle__input:checked + .mode-toggle__icon .mode-toggle__core {
+  transform: scale(1.8);
+}
+.mode-toggle__input:checked + .mode-toggle__icon .mode-toggle__cut {
+  transform: translate(0, 0);             /* slides in and carves the crescent */
+}
+.mode-toggle__input:checked + .mode-toggle__icon .mode-toggle__rays {
+  transform: rotate(90deg) scale(0);
+  opacity: 0;
+}
+
+/* keyboard focus */
+.mode-toggle__input:focus-visible + .mode-toggle__icon {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mode-toggle__icon,
+  .mode-toggle__core,
+  .mode-toggle__cut,
+  .mode-toggle__rays {
+    transition: none;
+  }
+}
 /* ── Footer v2 : 2 colonnes + barre du bas ── */
 .footer.footer-v2 {
     align-items: stretch;

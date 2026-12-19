@@ -50,11 +50,27 @@
 
                         <span></span>
                     </div>
-                    <label class="theme-toggle" for="theme-toggle-input" aria-label="Changer le thème">
-                        <input type="checkbox" id="theme-toggle-input">
-                        <span class="theme-toggle-track">
-                            <span class="theme-toggle-thumb"></span>
-                        </span>
+                    <label class="mode-toggle">
+                        <input class="mode-toggle__input" type="checkbox" role="switch" id="theme-toggle-input" aria-label="Changer le thème" />
+                        <svg class="mode-toggle__icon" viewBox="0 0 22 22" aria-hidden="true">
+                            <mask id="mode-toggle-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+                                <rect x="0" y="0" width="22" height="22" fill="#fff" />
+                                <circle class="mode-toggle__cut" cx="14.5" cy="6.5" r="9.5" fill="#000" />
+                            </mask>
+                            <g mask="url(#mode-toggle-mask)">
+                                <circle class="mode-toggle__core" cx="12" cy="12" r="5" />
+                            </g>
+                            <g class="mode-toggle__rays">
+                                <line x1="12" y1="1.5" x2="12" y2="4" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(45 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(90 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(135 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(180 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(225 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(270 12 12)" />
+                                <line x1="12" y1="1.5" x2="12" y2="4" transform="rotate(315 12 12)" />
+                            </g>
+                        </svg>
                     </label>
                 </div>
             </div>
