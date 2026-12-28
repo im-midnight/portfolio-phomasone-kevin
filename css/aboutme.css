@@ -1,5 +1,12 @@
 /* ── SECTION ABOUT ── */
+[data-theme="dark"] .about {
+    background-color: #16161a;
+    --bg-path: url(../assets/images/bg-totoro-dark.png);
+}
+
+
 .about {
+    --bg-path: url(../assets/images/bg-totoro.png);
     background-color: var(--headline);
     color: var(--bg);
     display: flex;
@@ -9,7 +16,7 @@
     padding: 6rem var(--gutter) 4rem;
     position: relative;
     overflow: hidden;
-    background-image: url(../assets/images/bg-totoro.png);
+    background-image: var(--bg-path);
     background-repeat: no-repeat;
     background-position: right -30vw bottom -2  2vw;
     background-size: 128vw auto;
@@ -255,8 +262,3 @@
 .toast.success i { color: #ffd803; }
 .toast.error i { color: #fc8888; }
 
-[data-theme="dark"] .about {
-    background-color: #16161a;
-    background-image: url(../assets/images/bg-totoro-dark.png);
-}
-    

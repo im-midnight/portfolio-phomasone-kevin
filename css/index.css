@@ -449,6 +449,9 @@ nav {
     display: flex;
     align-items: center;
     background-color: var(--tertiary);
+    background-image: url(../assets/images/bg-section-projects.jpg);
+    background-size: cover;
+    background-position: center;
 }
 
 .projets-teaser {
@@ -491,6 +494,7 @@ nav {
     text-decoration: none;
     color: inherit;
     transition: padding-left 0.3s ease, background-color 0.3s ease;
+    max-width: 80%;
 }
 
 .teaser-list .teaser-item:last-child {
