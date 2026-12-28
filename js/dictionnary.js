@@ -117,7 +117,6 @@ var data = {
         "policy-section-titleEX" : "Exemple",
         "example" : "Soit un utilisateur se connectant pour la première fois de la journée à 23h30. Il décide de se connecter une seconde fois par la suite à 00h07 : il sera alors considéré comme 2 personnes différentes car son ID a été modifié.",
         "footer-top" : "Retour en haut" ,
-        "footer-label" : "Retrouvez-moi",
         "footer-role" : "Étudiant en BUT Informatique",
         "footer-text" : "Linkedin est le moyen le plus simple de me joindre."
     },
@@ -239,7 +238,6 @@ var data = {
         "policy-section-titleEX" : "Example",
         "example" : "Suppose a user logs in for the first time that day at 11:30 PM. They then decide to log in a second time at 12:07 AM: they will be considered two different people because their ID has changed.",
         "footer-top" : "Back to Top",
-        "footer-label" : "Elsewhere",
         "footer-role" : "Student in BSc Computer Science",
         "footer-text" : "Linkedin is the easiest way to reach me."
     },
@@ -307,6 +305,7 @@ var data = {
         "hero-descMario" :"Một trò chơi platform lấy cảm hứng từ Super Mario Maker, được phát triển bằng Python kết hợp với Pygame trong năm nhất đại học. Trò chơi có trình chỉnh sửa màn chơi đầy đủ tính năng, hai loại kẻ thù có trí tuệ nhân tạo (AI), hệ thống vật phẩm, nhạc nền gốc do chính Mình sáng tác, và hỗ trợ tay cầm Xbox 360.", 
         "hero-titleWeb" : "Các trang web<br><span>của mình</span>",
         "hero-descWeb" : "Các trang web nhỏ được phát triển bằng HTML, CSS và JavaScript. Nhấp vào để xem trang web trực tiếp",
+        "card-link" : "Mở",
         "mini-card-name1": "Trang web về đồng hồ",
         "mini-card-desc1": "Dự án trang web bán hàng - Học CSS",
         "mini-card-name2": "Máy tính chỉ số BMI",
@@ -360,7 +359,6 @@ var data = {
         "policy-section-titleEX" : "Ví dụ",
         "example" : "Giả sử một người dùng đăng nhập lần đầu tiên trong ngày vào lúc 23h30. Sau đó, người dùng này quyết định đăng nhập lần thứ hai vào lúc 00h07: lúc này, người dùng sẽ được coi là hai người khác nhau vì ID của họ đã thay đổi.",
         "footer-top" : "Quay trở lại đầu trang",
-        "footer-label" : "Kết nối với mình",
         "footer-role" : "Sinh viên ngành Công nghệ Thông tin",
         "footer-text" : "Linkedin là cách dễ nhất để liên hệ với mình."
     }

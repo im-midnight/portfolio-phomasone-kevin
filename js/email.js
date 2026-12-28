@@ -55,8 +55,7 @@ function sendEmail() {
             document.getElementById("email").value = "";
             document.getElementById("message").value = "";
         })
-        .catch((error) => {
-            console.error("EmailJS error:", error);
+        .catch(() => {
             showToast(t.error, "error");
         })
         .finally(() => {

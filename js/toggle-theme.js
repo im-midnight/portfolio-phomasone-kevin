@@ -10,12 +10,11 @@ function applyTheme(dark) {
 
     const favicon = document.getElementById('favicon')
     if (favicon) {
-        favicon.href = dark ? '/assets/icon-dark.webp' : '/assets/icon.webp'
+        favicon.href = dark ? '/assets/images/icon-dark.webp' : '/assets/images/icon.webp'
     }
 }
 
-const stored = localStorage.getItem('theme')
-applyTheme(stored === 'dark')
+applyTheme(document.documentElement.getAttribute('data-theme') === 'dark')
 
 themeToggle.addEventListener('change', () => {
     applyTheme(themeToggle.checked)

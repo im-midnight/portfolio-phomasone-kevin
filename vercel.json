@@ -1,0 +1,114 @@
+{
+  "redirects": [
+    {
+      "source": "/index.css",
+      "destination": "/css/index.css",
+      "permanent": false
+    },
+    {
+      "source": "/aboutme.css",
+      "destination": "/css/aboutme.css",
+      "permanent": false
+    },
+    {
+      "source": "/privacyPolicy.css",
+      "destination": "/css/privacy.css",
+      "permanent": false
+    },
+    {
+      "source": "/assets/bg-totoro.png",
+      "destination": "/assets/images/bg-totoro.png",
+      "permanent": false
+    },
+    {
+      "source": "/assets/icon-dark.webp",
+      "destination": "/assets/images/icon-dark.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/favicon.png",
+      "destination": "/assets/images/favicon.png",
+      "permanent": false
+    },
+    {
+      "source": "/assets/icon.webp",
+      "destination": "/assets/images/icon.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/s.png",
+      "destination": "/assets/images/s.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/s-dark.webp",
+      "destination": "/assets/images/s-dark.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/bg-totoro-dark.png",
+      "destination": "/assets/images/bg-totoro-dark.png",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/mini_projets.css",
+      "destination": "/css/projets/mini_projets.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/projets.css",
+      "destination": "/css/projets/projets.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/web/web.css",
+      "destination": "/css/projets/web.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/analyse/analyse.css",
+      "destination": "/css/projets/analyse.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/particule/particule.css",
+      "destination": "/css/projets/particule.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/mario/mario.css",
+      "destination": "/css/projets/mario.css",
+      "permanent": false
+    },
+    {
+      "source": "/Projets/flip7/flip7.css",
+      "destination": "/css/projets/flip7.css",
+      "permanent": false
+    },
+    {
+      "source": "/assets/font/:path*",
+      "destination": "/assets/fonts/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/assets/projets/assets/particle-poster.png",
+      "destination": "/assets/images/projets/particle-poster.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/projets/assets/flip7-poster.png",
+      "destination": "/assets/images/projets/flip7-poster.webp",
+      "permanent": false
+    },
+    {
+      "source": "/assets/projets/assets/:file(.*\\.mp4)",
+      "destination": "/assets/videos/:file",
+      "permanent": false
+    },
+    {
+      "source": "/assets/projets/assets/:file",
+      "destination": "/assets/images/projets/:file",
+      "permanent": false
+    }
+  ]
+}
