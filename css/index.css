@@ -594,6 +594,9 @@ nav {
     display: flex;
     flex-direction: column;
     background-color: var(--accent);
+    /* background-image: url(../assets/images/bg-section-formation.jpeg);
+    background-size: cover;
+    background-position: center; */
 }
 
 /* ── Formation — même format liste que les projets ── */
